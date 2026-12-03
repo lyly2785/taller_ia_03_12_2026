@@ -141,20 +141,43 @@
     <p class="eyebrow" style="color:#c2410c">Disponible hasta el 05/12/2026, 2:00 p. m.</p>
     <p class="eyebrow">Grupo Horizonte Educa Perú &middot; CETPRO 03 Lima &middot; 03/12/2026</p>
     <h1>Material del curso: instrumentos de evaluación con IA</h1>
-    <p>Sesión "Elaboración de instrumentos de evaluación con la IA" &mdash; CETPRO 03 Lima, Auditorio CETPRO Santa Vicenta María. Copia el prompt, pégalo en la herramienta que elijas, adjunta tu hoja de información o ficha de actividad y completa los datos entre corchetes. No ingreses datos personales de estudiantes.</p>
+    <p>Curso "Elaboración de instrumentos de evaluación con la IA" &mdash; CETPRO 03 Lima, Auditorio CETPRO Santa Vicenta María. No ingrese datos personales de estudiantes en la IA.</p>
   </header>
 
   <div class="card" id="material">
-    <h2>Material para descargar</h2>
-    <p><a href="generador.html"><b>Abrir el Generador CETPRO con IA</b></a>: sílabo, ficha de actividad, hoja de información, instrumento y registro, paso a paso.</p>
-    <p class="subt">Documentos de ejemplo usados en el taller. Descárguelos en su laptop y adjúntelos a la herramienta de IA.</p>
+    <h2>Material del taller</h2>
+    <p><a href="generador.html" style="display:inline-block;background:#f2660f;color:#fff;padding:12px 18px;border-radius:8px;font-weight:bold;text-decoration:none">Abrir el Generador CETPRO con IA</a></p>
+    <p class="subt">Escriba su prompt RITA paso a paso: ficha de actividad, instrumento de evaluación y registro. Descargue cada resultado en Word.</p>
     <ul>
-      <li><a href="material/Hoja_Informacion_N04_Tejeduria.docx" download>Hoja de Información N.° 04 (Tejeduría) – Word</a> &middot; Ejercicio 1</li>
-      <li><a href="material/Lista_de_cotejo_N04_Tejeduria.docx" download>Lista de cotejo N.° 04 (Tejeduría) – Word</a> &middot; referencia</li>
-      <li><a href="material/Ficha_de_Actividad_N16_Planchado_y_embolsado.docx" download>Ficha de Actividad N.° 16 (planchado y embolsado) – Word</a> &middot; Ejercicio 2</li>
-      <li><a href="material/Prompts_taller_CETPRO03.txt" download>Todos los prompts en texto (.txt)</a></li>
+      <li><a href="material/Silabo_modelo_Panaderia_corregido.docx" download>Sílabo modelo: Panadería básica y panes comerciales (Word)</a> · punto de partida del taller</li>
     </ul>
-    <p class="note">Secuencia de la sesión en el CETPRO: Inicio (motivación, saberes previos, conflicto cognitivo, propósito) &rarr; Desarrollo (procesamiento de la información, demostración, práctica dirigida, transferencia) &rarr; Cierre (evaluación, retroalimentación, metacognición).</p>
+    <p class="note">Ruta de elaboración: sílabo → ficha de actividad → hoja de información → instrumento de evaluación → registro. El instrumento se construye desde el indicador de logro de la ficha de actividad.</p>
+  </div>
+
+  <div class="card" id="ficha">
+    <h2>Momento 2 &middot; Prompt modelo: ficha de actividad</h2>
+    <p class="subt">Compare con el prompt que escribió en parejas. Adjunte el sílabo modelo en la herramienta de IA.</p>
+    <pre class="prompt" id="f0"><b>Rol:</b> Actúa como docente de taller de Panadería y pastelería en un CETPRO.
+
+<b>Interacción:</b> Adjunto el sílabo de mi unidad didáctica. Esta ficha trabaja el indicador C1 I1 Realiza el pesado de la materia prima, insumos y aditivos, de acuerdo con las unidades de medida, ficha técnica y plan de producción; aprendizaje a lograr: pesado de insumos para pan francés aplicando el porcentaje panadero; duración: 225 minutos en el taller de panificación. Pregúntame si falta un dato.
+
+<b>Tarea:</b> Elabora la ficha de actividad: información general; secuencia de inicio, proceso y cierre con estrategias, recursos y tiempos; y la sección de evaluación: indicador, criterios, técnica e instrumento.
+
+<b>Adaptabilidad:</b> Tiempos que sumen 225 minutos; criterios observables; escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU); sin niveles AD, A, B, C; tabla lista para Word.</pre>
+    <button class="copy" data-target="f0">Copiar prompt</button>
+  </div>
+
+  <div class="card" id="instrumento">
+    <h2>Momento 3 &middot; Prompt modelo: instrumento desde el indicador</h2>
+    <p class="subt">Adjunte la ficha de actividad que obtuvo en el Momento 2.</p>
+    <pre class="prompt" id="i0"><b>Rol:</b> Actúa como especialista en evaluación por competencias de CETPRO.
+
+<b>Interacción:</b> Adjunto mi ficha de actividad. Indicador a evaluar: C1 I1 (pesado de insumos). Pregúntame si falta un dato.
+
+<b>Tarea:</b> Elabora una lista de cotejo con 5 ítems observables del pesado, columnas Sí, No y retroalimentación, y su conversión a nota.
+
+<b>Adaptabilidad:</b> Un desempeño observable por ítem; sin términos vagos; escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU); sin niveles AD, A, B, C; tabla lista para Word.</pre>
+    <button class="copy" data-target="i0">Copiar prompt</button>
   </div>
 
   <div class="legend">
@@ -173,78 +196,7 @@
       <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Copilot</a>
       <a href="https://chat.deepseek.com/" target="_blank" rel="noopener">DeepSeek</a>
     </div>
-    <p class="note">Si la herramienta no permite adjuntar archivos, copia y pega el texto de la hoja de información dentro del prompt. Las respuestas varían entre herramientas: compáralas y valida siempre el resultado antes de aplicarlo.</p>
-  </div>
-
-  <div class="card" id="ej1">
-    <h2>Ejercicio 1 &middot; Lista de cotejo</h2>
-    <p class="subt">ChatGPT, Gemini, Copilot o DeepSeek. Adjunta la Hoja de Información N°04 (o la de tu módulo).</p>
-    <pre class="prompt" id="a0"><b>Rol:</b> Actúa como especialista en evaluación de educación técnico-productiva (CETPRO), módulo de Tejeduría.
-
-<b>Interacción:</b> Adjunto la Hoja de Información N°04 (unidades de medida, cálculo de materiales, presupuesto de producción y precio de venta). Capacidad de la unidad didáctica: [pegar]. Indicador de logro: [pegar]. Pregúntame antes de responder si necesitas algún dato adicional.
-
-<b>Tarea:</b> Elabora una lista de cotejo con indicadores observables agrupados por dimensiones (una por apartado de la hoja, más una de actitudes en el taller). Columnas: N.°, indicador, Logrado, No logrado, retroalimentación. Incluye la escala de resultado según el número de indicadores logrados.
-
-<b>Adaptabilidad:</b> Un solo desempeño observable por indicador, redactado en tercera persona. No incluyas contenidos que no estén en la hoja. Si el resultado se convierte a nota: Escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU, Lineamientos Académicos Generales para CETPRO). Presenta la tabla lista para copiar a Word y ajústala según mi retroalimentación.</pre>
-    <button class="copy" data-target="a0">Copiar prompt</button>
-  </div>
-  <div class="card" id="ej2">
-    <h2>Ejercicio 2 &middot; Parte A: Rúbrica de planchado y embolsado</h2>
-    <p class="subt">ChatGPT, Gemini, Copilot o DeepSeek. Adjunta o pega la Ficha de Actividad N°16 (o la de tu módulo).</p>
-    <pre class="prompt" id="b0"><b>Rol:</b> Actúa como especialista en evaluación de educación técnico-productiva (CETPRO), módulo Técnicas de procesos de acabados en prendas de vestir.
-
-<b>Interacción:</b> Adjunto la Ficha de Actividad N°16. Unidad didáctica: Técnicas de planchado y embolsado de prendas de vestir. Capacidad: UC2 C1 Realizar el control de calidad en las diversas prendas confeccionadas basándose en los requerimientos establecidos en la ficha técnica. Indicador de logro: C2 I1 Realiza la eliminación de hilos sobrantes de las prendas de vestir según especificaciones técnicas. Pregúntame antes de responder si necesitas algún dato adicional.
-
-<b>Tarea:</b> Elabora una rúbrica analítica con 4 criterios técnicos y 1 criterio actitudinal, 4 niveles de desempeño (4, 3, 2 y 1 puntos por criterio) y puntaje total sobre 20. Agrega un espacio de retroalimentación.
-
-<b>Adaptabilidad:</b> Escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU, Lineamientos Académicos Generales para CETPRO). Descriptores observables en el taller y graduales entre niveles. No uses los niveles AD, A, B, C de Educación Básica. Presenta la rúbrica en tabla lista para Word.</pre>
-    <button class="copy" data-target="b0">Copiar prompt</button>
-  </div>
-  <div class="card" id="ej2b">
-    <h2>Ejercicio 2 &middot; Parte B: ajustar con criterio docente</h2>
-    <p class="subt">Escríbelo en el mismo chat, después de la Parte A.</p>
-    <pre class="prompt" id="b1">Ajusta la rúbrica: mis estudiantes son personas adultas con experiencia previa en confección; la actividad dura 270 minutos en el Taller N°09; incluye el uso seguro de tijera de precisión y cortahilos; los rangos de calificación deben considerar 13 como nota mínima aprobatoria. Entrega solo la rúbrica final.</pre>
-    <button class="copy" data-target="b1">Copiar prompt</button>
-    <p class="lbl">Luego, a mano</p>
-    <ol class="steps">
-      <li>Haz al menos 2 cambios que solo tú conoces de tu grupo (ej. tolerancias de la ficha técnica, errores frecuentes).</li>
-      <li>Compara con tu rúbrica original: ¿qué mejoró?, ¿qué le faltó a la IA?, ¿la suma da 20 y el 13 es aprobatorio?</li>
-    </ol>
-  </div>
-  <div class="card" id="ej3">
-    <h2>Ejercicio 3 &middot; Registro de evaluación en Excel</h2>
-    <p class="subt">ChatGPT, Gemini, Copilot o DeepSeek. Usa datos ficticios, sin nombres reales.</p>
-    <pre class="prompt" id="c0"><b>Rol:</b> Actúa como asistente experto en hojas de cálculo (Excel o Google Sheets) para registros de evaluación docente.
-
-<b>Interacción:</b> Mi registro tiene, por estudiante, las columnas C1, C2, C3, C4 y Actitudinal (0 a 20) en las columnas C a G, desde la fila 5. Algunas filas están vacías y aparece el error #DIV/0!. Uso Excel en español. Pregúntame antes de responder si necesitas algún dato adicional.
-
-<b>Tarea:</b> Dame las fórmulas para: 1) el promedio por estudiante redondeado a entero; 2) la condición Aprobado (13 a 20) o Desaprobado (0 a 12); 3) el conteo de estudiantes por condición.
-
-<b>Adaptabilidad:</b> Escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU, Lineamientos Académicos Generales para CETPRO). Usa funciones en español (PROMEDIO, REDONDEAR, SI.ERROR, SI, CONTAR.SI) y explica cada fórmula paso a paso. Las filas vacías deben quedar en blanco, sin error. Ajusta según mi versión de Excel.</pre>
-    <button class="copy" data-target="c0">Copiar prompt</button>
-  </div>
-  <div class="card" id="notebooklm">
-    <h2>Paso 2 &middot; NotebookLM: validar el instrumento con la fuente</h2>
-    <p class="subt">NotebookLM responde citando la fuente cargada, lo que permite verificar cada indicador.</p>
-    <ol class="steps">
-      <li>Crear un notebook nuevo.</li>
-      <li>Subir como fuentes la hoja de información o ficha de actividad y el instrumento generado (Word o PDF).</li>
-      <li>Escribir esta solicitud en el chat del notebook.</li>
-    </ol>
-    <pre class="prompt" id="n0">Con base solo en las fuentes cargadas, revisa cada indicador o criterio del instrumento e indica en una tabla: indicador, ¿tiene sustento en la fuente? (sí/no), cita de la fuente y observación. Señala los indicadores que evalúan contenidos que no están en la fuente.</pre>
-    <button class="copy" data-target="n0">Copiar prompt</button>
-  </div>
-  <div class="card" id="ej4">
-    <h2>Ejercicio 4 &middot; Mejorar un instrumento existente</h2>
-    <p class="subt">ChatGPT, Gemini, Copilot o DeepSeek. Adjunta tu lista de cotejo o rúbrica.</p>
-    <pre class="prompt" id="d0"><b>Rol:</b> Actúa como especialista en evaluación de educación técnico-productiva (CETPRO) y revisor de instrumentos de evaluación.
-
-<b>Interacción:</b> Adjunto mi lista de cotejo o rúbrica, y la capacidad e indicadores de logro de la unidad didáctica. Si falta algún dato, pregúntamelo antes de responder.
-
-<b>Tarea:</b> Revisa el instrumento: coherencia con la capacidad e indicador de logro, indicadores observables, un desempeño por ítem, escala y puntajes que sumen correctamente. Entrega una tabla: ítem, observación, propuesta de mejora.
-
-<b>Adaptabilidad:</b> Escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU, Lineamientos Académicos Generales para CETPRO). No reescribas todo el instrumento: solo propone cambios justificados. Mantén el formato institucional y ajusta según mi retroalimentación.</pre>
-    <button class="copy" data-target="d0">Copiar prompt</button>
+    <p class="note">Si la herramienta no permite adjuntar archivos, copia y pega el texto del documento (sílabo o ficha) dentro del prompt. Las respuestas varían entre herramientas: compáralas y valida siempre el resultado antes de aplicarlo.</p>
   </div>
   <footer>
     <strong>La IA propone. Tú decides.</strong> Valida cada instrumento frente a tu unidad didáctica y a la RVM N.° 188-2020-MINEDU antes de aplicarlo.

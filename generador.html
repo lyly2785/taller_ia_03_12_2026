@@ -106,7 +106,8 @@
 
 <div class="step" id="s2"><div class="grid">
  <div class="card"><h2>2. Ficha de actividad (una sesión)</h2><p class="sub">Parte de un sílabo ya hecho. Descargue el modelo: <a href="material/Silabo_modelo_Panaderia_corregido.docx" download>Sílabo modelo de Panadería (Word)</a>.</p>
-  <label>Indicador de logro de esta ficha</label><select id="ind2"></select>
+  <label>Indicador de logro de esta ficha</label><input id="ind2" list="indlist" placeholder="Cópielo del sílabo. Ej.: C1 I1 Realiza el pesado de la materia prima…"><p class="hint">Escríbalo o péguelo desde el sílabo.</p>
+  <div class="btns"><button class="sec" onclick="usarModelo()">Usar datos del sílabo modelo</button></div>
   <label>Aprendizaje a lograr</label><input id="aprend" placeholder="Ej.: Pesado de insumos para pan francés según la ficha técnica">
   <div class="row"><div><label>Duración (minutos)</label><input id="dur" placeholder="Ej.: 270"></div><div><label>Ambiente</label><input id="amb" placeholder="Ej.: Taller de panificación"></div></div>
  </div><div class="card" id="b2"></div></div></div>
@@ -119,8 +120,9 @@
 <div class="step" id="s4"><div class="grid">
  <div class="card"><h2>4. Instrumento de evaluación</h2><p class="sub">Se construye desde el indicador de logro de la ficha, no desde la hoja de información.</p>
   <label>Instrumento</label><select id="instr"><option value="lista">Lista de cotejo (observación del proceso)</option><option value="rubrica">Rúbrica analítica (producto final)</option><option value="progresion">Cuadro de progresión (avance por tarea)</option><option value="prueba">Prueba objetiva (conocimientos)</option></select>
-  <label>Indicador de logro a evaluar</label><select id="ind4"></select>
+  <label>Indicador de logro a evaluar</label><input id="ind4" list="indlist" placeholder="Cópielo de su ficha de actividad. Ej.: C1 I1 …">
   <label>N.° de criterios, ítems o preguntas</label><input id="ncrit" placeholder="Ej.: 5">
+  <div class="btns"><button class="sec" onclick="usarModelo()">Usar datos del sílabo modelo</button></div>
  </div><div class="card" id="b4"></div></div></div>
 
 <div class="step" id="s5"><div class="grid">
@@ -133,6 +135,7 @@
   <div class="btns"><a class="ghost" href="https://notebooklm.google.com/" target="_blank" rel="noopener">Abrir NotebookLM</a></div>
  </div><div class="card" id="b6"></div></div></div>
 
+<datalist id="indlist"></datalist>
 <footer>La IA propone. Usted decide. Valide cada documento frente al plan de estudios de su CETPRO y la RVM N.° 188-2020-MINEDU (escala vigesimal, nota mínima aprobatoria 13) antes de aplicarlo.</footer>
 </div>
 
@@ -194,16 +197,15 @@ function build(n){var b=$('b'+n),h='<h2>Su prompt RITA</h2><p class="sub">Escrib
 function armar(n){var t=L4.map(function(L){return NOMB[L]+': '+(v(L+n)||'['+NOMB[L].toLowerCase()+']')}).join('\n\n');
  if(n==1)t+='\n\nDatos de mi unidad didáctica:\n'+datos()+(v('contenidos')?'\nContenidos que ya tengo: '+v('contenidos'):'');
  return t}
-function verEj(n){var m=modelo(n),lleno=L4.some(function(L){return v(L+n)});
+function verEj(n){if(n>1)usarModelo();var m=modelo(n),lleno=L4.some(function(L){return v(L+n)});
  if(lleno&&!confirm('¿Reemplazar lo que escribió por el ejemplo? Antes compare su versión con la del ejemplo.'))return;
  L4.forEach(function(L){$(L+n).value=m[L]});refresh()}
 function borrarR(n){L4.forEach(function(L){$(L+n).value=''});refresh()}
-function cp(n){var t=$('p'+n).textContent;
- function ok(){var c=$('c'+n);if(c)c.textContent='Copiado. Péguelo en la IA.'}
- if(navigator.clipboard&&window.isSecureContext!==false){navigator.clipboard.writeText(t).then(ok,function(){fb(t);ok()})}else{fb(t);ok()}}
-function fb(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove()}
-function fillInd(){var L=v('indicadores').split(/\n/).map(function(x){return x.trim()}).filter(Boolean);
- ['ind2','ind4'].forEach(function(id){var s=$(id),cur=s.value||mem[id];s.innerHTML=L.length?L.map(function(x){return '<option>'+x.replace(/</g,'&lt;')+'</option>'}).join(''):'<option value="">(escriba los indicadores en el paso 0)</option>';if(cur&&L.indexOf(cur)>-1)s.value=cur})}
+function cp(n){var t=$('p'+n).textContent;var ok=fb(t);
+ try{if(navigator.clipboard)navigator.clipboard.writeText(t).catch(function(){})}catch(e){}
+ var c=$('c'+n);if(c)c.textContent=ok?'Copiado. Péguelo en la IA con Ctrl + V (Mac: Cmd + V).':'Si no se copió, pulse «Copiar prompt» y vuelva a intentarlo.'}
+function fb(t){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.top='0';a.style.opacity='0';document.body.appendChild(a);a.focus();a.select();a.setSelectionRange(0,t.length);var r=false;try{r=document.execCommand('copy')}catch(e){}a.remove();return r}
+function fillInd(){var L=v('indicadores').split(/\n/).map(function(x){return x.trim()}).filter(Boolean);$('indlist').innerHTML=L.map(function(x){return '<option value="'+x.replace(/"/g,'&quot;')+'">'}).join('')}
 function go(s){document.querySelectorAll('.step').forEach(function(e){e.classList.remove('on')});$('s'+s).classList.add('on');
  document.querySelectorAll('#chain button').forEach(function(b){b.classList.toggle('on',b.dataset.s==s)});fillInd();if(s>0&&!$('p'+s))build(s);refresh();window.scrollTo(0,0)}
 
@@ -229,7 +231,7 @@ function save(){document.querySelectorAll('input,select,textarea').forEach(funct
 var REQ={cetpro:'CETPRO',programa:'Programa de estudios',modulo:'Módulo',ud:'Unidad didáctica',creditos:'Créditos',horas:'Horas',uc:'Unidad de competencia',capacidad:'Capacidad',indicadores:'Indicadores de logro'};
 function faltan(){var f=[];for(var k in REQ)if(!v(k))f.push(REQ[k]);return f}
 function refresh(){save();var on=document.querySelector('.step.on');if(!on)return;var n=+on.id.slice(1);if(n>0&&$('p'+n))$('p'+n).textContent=armar(n);
- var w=$('w'+n);if(w){var f=faltan();w.style.display=f.length?'block':'none';w.innerHTML='<b>Faltan datos del paso 0:</b> '+f.join(', ')+'. Sin ellos la IA los inventará. <a href="#" onclick="go(0);return false">Completar datos</a>'}}
+ var w=$('w'+n);if(w&&n==1){var f=faltan();w.style.display=f.length?'block':'none';w.innerHTML='<b>Faltan datos del paso 0:</b> '+f.join(', ')+'. Sin ellos la IA los inventará. <a href="#" onclick="go(0);return false">Completar datos</a>'}}
 var EJ={cetpro:'CETPRO Santa Vicenta María',nivel:'Auxiliar técnico',programa:'Panadería y pastelería (C0610-1-001)',modulo:'Elaboración de productos de panadería',ud:'Panadería básica y panes comerciales',creditos:'3 (1 teórico + 2 prácticos)',horas:'80',periodo:'2026-II',modalidad:'Presencial',
  uc:'UC2 Realizar el mezclado de la materia prima e insumos, según procedimientos establecidos y normativa correspondiente.',
  capacidad:'UC2 C1 Elaborar diversos tipos de panes comerciales aplicando técnicas de panificación directa y controlando los parámetros de tiempo, temperatura e higiene según ficha técnica.',
@@ -237,6 +239,10 @@ var EJ={cetpro:'CETPRO Santa Vicenta María',nivel:'Auxiliar técnico',programa:
  empleab:'Cultura ambiental',nses:'16',hses:'5',contenidos:'BPM e higiene en taller; equipos y utensilios; porcentaje panadero; método directo; amasado y desarrollo del gluten; fermentación, formado y horneado.',
  aprend:'Pesado de insumos para pan francés aplicando el porcentaje panadero',dur:'225',amb:'Taller de panificación',ncrit:'5',cols:'C1, C2, C3, C4 y Actitudinal (0 a 20), columnas C a G desde la fila 5'};
 function ejemplo(){if(v('ud')&&!confirm('¿Reemplazar los datos escritos por el ejemplo?'))return;for(var k in EJ){var e=$(k);if(e)e.value=EJ[k]}fillInd();save();$('saved').textContent='Ejemplo cargado: datos del sílabo modelo de Panadería.'}
+function usarModelo(){for(var k in EJ){var e=$(k);if(e&&!e.value.trim())e.value=EJ[k]}
+ if($('ind2')&&!v('ind2'))$('ind2').value=EJ.indicadores.split('\n')[0];
+ if($('ind4')&&!v('ind4'))$('ind4').value=EJ.indicadores.split('\n')[0];
+ fillInd();refresh()}
 function limpiar(){if(!confirm('¿Borrar todos los datos de este navegador?'))return;mem={};try{localStorage.removeItem(KEY)}catch(e){}location.reload()}
 try{mem=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){mem={}}
 for(var k in mem){var e=$(k);if(e&&e.tagName)e.value=mem[k]}
