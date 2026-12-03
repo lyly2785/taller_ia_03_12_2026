@@ -144,9 +144,15 @@
     <p>Curso "Elaboración de instrumentos de evaluación con la IA" &mdash; CETPRO 03 Lima, Auditorio CETPRO Santa Vicenta María. No ingrese datos personales de estudiantes en la IA.</p>
   </header>
 
+  <div class="card" id="silabo">
+    <h2>1 &middot; Descargue el sílabo modelo</h2>
+    <p class="subt">Es el punto de partida del taller. Guárdelo en su laptop: lo adjuntará en la IA.</p>
+    <p><a href="material/Silabo_modelo_Panaderia_corregido.docx" download style="display:inline-block;background:#f2660f;color:#fff;padding:12px 18px;border-radius:8px;font-weight:bold;text-decoration:none">Descargar sílabo modelo de Panadería (Word)</a></p>
+  </div>
+
   <div class="card" id="herramientas">
-    <h2>1 &middot; Elija su herramienta de IA</h2>
-    <p class="subt">Arme su prompt RITA para la ficha de actividad y llévelo a la herramienta que prefiera. Adjunte el <a href="material/Silabo_modelo_Panaderia_corregido.docx" download>sílabo modelo de Panadería (Word)</a>.</p>
+    <h2>2 &middot; Elija su herramienta de IA</h2>
+    <p class="subt">Abra la herramienta que prefiera; ahí pegará los prompts de las tarjetas siguientes.</p>
     <div class="tools">
       <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
       <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a>
@@ -164,7 +170,7 @@
   </div>
 
   <div class="card" id="ficha">
-    <h2>2 &middot; Momento 2: prompt de la ficha de actividad</h2>
+    <h2>3 &middot; Momento 2: prompt de la ficha de actividad</h2>
     <p class="subt">Compárelo con el que usted escribió (¿qué le faltó a su Rol, Interacción, Tarea o Adaptabilidad?). Luego copie el prompt, péguelo en la IA y adjunte el sílabo modelo.</p>
     <pre class="prompt" id="f0"><b>Rol:</b> Actúa como docente de taller de Panadería y pastelería en un CETPRO.
 
@@ -177,7 +183,7 @@
   </div>
 
   <div class="card" id="instrumento">
-    <h2>3 &middot; Momento 3: instrumento desde el indicador de logro</h2>
+    <h2>4 &middot; Momento 3: instrumento desde el indicador de logro</h2>
     <p class="subt">Copie el prompt, péguelo en la IA y adjunte la ficha de actividad que obtuvo en el Momento 2.</p>
     <pre class="prompt" id="i0"><b>Rol:</b> Actúa como especialista en evaluación por competencias de CETPRO.
 
@@ -189,7 +195,7 @@
     <button class="copy" data-target="i0">Copiar prompt</button>
   </div>
   <div class="card" id="registro">
-    <h2>4 &middot; Registro de evaluación en Excel</h2>
+    <h2>5 &middot; Registro de evaluación en Excel</h2>
     <p class="subt">Use datos ficticios, sin nombres reales de estudiantes.</p>
     <pre class="prompt" id="r0"><b>Rol:</b> Actúa como asistente experto en hojas de cálculo (Excel o Google Sheets) para registros de evaluación de CETPRO.
 
@@ -202,7 +208,7 @@
   </div>
 
   <div class="card" id="validar">
-    <h2>5 &middot; Validar en NotebookLM: sílabo, ficha e instrumento</h2>
+    <h2>6 &middot; Validar en NotebookLM: sílabo, ficha e instrumento</h2>
     <p class="subt">1) Abra <a href="https://notebooklm.google.com/" target="_blank" rel="noopener">NotebookLM</a> y cree un cuaderno nuevo. 2) Suba como fuentes su sílabo, su ficha de actividad y su instrumento (Word o PDF). 3) Copie este prompt y péguelo en el chat del cuaderno. (También funciona en ChatGPT adjuntando los tres documentos).</p>
     <pre class="prompt" id="v0"><b>Rol:</b> Actúa como revisor de documentos curriculares de CETPRO.
 
@@ -215,7 +221,7 @@
   </div>
 
   <div class="card" id="mejorar">
-    <h2>6 &middot; Transferencia: mejore su instrumento</h2>
+    <h2>7 &middot; Transferencia: mejore su instrumento</h2>
     <p class="subt">Adjunte una lista de cotejo o rúbrica que ya use en su módulo.</p>
     <pre class="prompt" id="m0"><b>Rol:</b> Actúa como especialista en evaluación por competencias de CETPRO y revisor de instrumentos de evaluación.
 
