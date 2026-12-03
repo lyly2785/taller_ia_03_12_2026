@@ -1,0 +1,2 @@
+# taller_ia_03_12_2026
+TALLER DE IA - CETPRO UGEL 03
