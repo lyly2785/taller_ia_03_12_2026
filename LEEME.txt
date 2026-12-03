@@ -1,10 +1,10 @@
 MATERIAL DEL CURSO - ELABORACIÓN DE INSTRUMENTOS DE EVALUACIÓN CON LA IA
 CETPRO 03 Lima - 03/12/2026 - Grupo Horizonte Educa Perú
 
-Enlace único (laptop o celular): lyly2785.github.io/cetpro03
+Enlace único (laptop o celular): lyly2785.github.io/taller_ia_03_12_2026
 
 Contenido:
-- index.html: página con todos los prompts (botón "Copiar prompt"), enlaces a ChatGPT, Gemini, Copilot y DeepSeek, y material para descargar. Funciona también sin internet al abrirla desde esta carpeta (los enlaces a las herramientas de IA sí requieren internet).
-- material/: hojas de ejemplo en Word, prompts en texto y QR del material.
+- index.html: página principal con los prompts para copiar (tarjetas 2 a 6), el sílabo modelo y enlaces a ChatGPT, Gemini, Copilot y DeepSeek. Funciona también sin internet al abrirla desde esta carpeta (los enlaces a las herramientas de IA sí requieren internet).
+- material/: sílabo modelo de Panadería (Word) y código QR de la página.
 
 Regla de oro: no suba nombres, DNI ni notas reales de estudiantes a la IA.

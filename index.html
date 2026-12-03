@@ -144,40 +144,16 @@
     <p>Curso "Elaboración de instrumentos de evaluación con la IA" &mdash; CETPRO 03 Lima, Auditorio CETPRO Santa Vicenta María. No ingrese datos personales de estudiantes en la IA.</p>
   </header>
 
-  <div class="card" id="material">
-    <h2>Material del taller</h2>
-    <p><a href="generador.html" style="display:inline-block;background:#f2660f;color:#fff;padding:12px 18px;border-radius:8px;font-weight:bold;text-decoration:none">Abrir el Generador CETPRO con IA</a></p>
-    <p class="subt">Escriba su prompt RITA paso a paso: ficha de actividad, instrumento de evaluación y registro. Descargue cada resultado en Word.</p>
-    <ul>
-      <li><a href="material/Silabo_modelo_Panaderia_corregido.docx" download>Sílabo modelo: Panadería básica y panes comerciales (Word)</a> · punto de partida del taller</li>
-    </ul>
-    <p class="note">Ruta de elaboración: sílabo → ficha de actividad → hoja de información → instrumento de evaluación → registro. El instrumento se construye desde el indicador de logro de la ficha de actividad.</p>
-  </div>
-
-  <div class="card" id="ficha">
-    <h2>Momento 2 &middot; Prompt modelo: ficha de actividad</h2>
-    <p class="subt">Compare con el prompt que escribió en parejas. Adjunte el sílabo modelo en la herramienta de IA.</p>
-    <pre class="prompt" id="f0"><b>Rol:</b> Actúa como docente de taller de Panadería y pastelería en un CETPRO.
-
-<b>Interacción:</b> Adjunto el sílabo de mi unidad didáctica. Esta ficha trabaja el indicador C1 I1 Realiza el pesado de la materia prima, insumos y aditivos, de acuerdo con las unidades de medida, ficha técnica y plan de producción; aprendizaje a lograr: pesado de insumos para pan francés aplicando el porcentaje panadero; duración: 225 minutos en el taller de panificación. Pregúntame si falta un dato.
-
-<b>Tarea:</b> Elabora la ficha de actividad: información general; secuencia de inicio, proceso y cierre con estrategias, recursos y tiempos; y la sección de evaluación: indicador, criterios, técnica e instrumento.
-
-<b>Adaptabilidad:</b> Tiempos que sumen 225 minutos; criterios observables; escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU); sin niveles AD, A, B, C; tabla lista para Word.</pre>
-    <button class="copy" data-target="f0">Copiar prompt</button>
-  </div>
-
-  <div class="card" id="instrumento">
-    <h2>Momento 3 &middot; Prompt modelo: instrumento desde el indicador</h2>
-    <p class="subt">Adjunte la ficha de actividad que obtuvo en el Momento 2.</p>
-    <pre class="prompt" id="i0"><b>Rol:</b> Actúa como especialista en evaluación por competencias de CETPRO.
-
-<b>Interacción:</b> Adjunto mi ficha de actividad. Indicador a evaluar: C1 I1 (pesado de insumos). Pregúntame si falta un dato.
-
-<b>Tarea:</b> Elabora una lista de cotejo con 5 ítems observables del pesado, columnas Sí, No y retroalimentación, y su conversión a nota.
-
-<b>Adaptabilidad:</b> Un desempeño observable por ítem; sin términos vagos; escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU); sin niveles AD, A, B, C; tabla lista para Word.</pre>
-    <button class="copy" data-target="i0">Copiar prompt</button>
+  <div class="card" id="herramientas">
+    <h2>1 &middot; Elija su herramienta de IA</h2>
+    <p class="subt">Arme su prompt RITA para la ficha de actividad y llévelo a la herramienta que prefiera. Adjunte el <a href="material/Silabo_modelo_Panaderia_corregido.docx" download>sílabo modelo de Panadería (Word)</a>.</p>
+    <div class="tools">
+      <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
+      <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a>
+      <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Copilot</a>
+      <a href="https://chat.deepseek.com/" target="_blank" rel="noopener">DeepSeek</a>
+    </div>
+    <p class="note">Si la herramienta no permite adjuntar archivos, copia y pega el texto del documento (sílabo o ficha) dentro del prompt. Las respuestas varían entre herramientas: compáralas y valida siempre el resultado antes de aplicarlo. Ruta de elaboración: sílabo → ficha de actividad → hoja de información → instrumento → registro.</p>
   </div>
 
   <div class="legend">
@@ -187,17 +163,70 @@
     <span>A &mdash; Adaptabilidad</span>
   </div>
 
-  <div class="card" id="herramientas">
-    <h2>Elige tu herramienta</h2>
-    <p class="subt">El mismo prompt RITA funciona en las cuatro.</p>
-    <div class="tools">
-      <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
-      <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a>
-      <a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Copilot</a>
-      <a href="https://chat.deepseek.com/" target="_blank" rel="noopener">DeepSeek</a>
-    </div>
-    <p class="note">Si la herramienta no permite adjuntar archivos, copia y pega el texto del documento (sílabo o ficha) dentro del prompt. Las respuestas varían entre herramientas: compáralas y valida siempre el resultado antes de aplicarlo.</p>
+  <div class="card" id="ficha">
+    <h2>2 &middot; Momento 2: prompt de la ficha de actividad</h2>
+    <p class="subt">Compárelo con el que usted escribió (¿qué le faltó a su Rol, Interacción, Tarea o Adaptabilidad?). Luego copie el prompt, péguelo en la IA y adjunte el sílabo modelo.</p>
+    <pre class="prompt" id="f0"><b>Rol:</b> Actúa como docente de taller de Panadería y pastelería en un CETPRO.
+
+<b>Interacción:</b> Adjunto el sílabo de mi unidad didáctica. Esta ficha trabaja el indicador C1 I1 Realiza el pesado de la materia prima, insumos y aditivos, de acuerdo con las unidades de medida, ficha técnica y plan de producción; aprendizaje a lograr: pesado de insumos para pan francés aplicando el porcentaje panadero; duración: 225 minutos en el taller de panificación. Pregúntame si falta un dato.
+
+<b>Tarea:</b> Elabora la ficha de actividad: información general; secuencia de inicio, proceso y cierre con estrategias, recursos y tiempos; y la sección de evaluación: indicador, criterios, técnica e instrumento.
+
+<b>Adaptabilidad:</b> Tiempos que sumen 225 minutos; criterios observables; escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU); sin niveles AD, A, B, C; entrégalo en un archivo Word (.docx) descargable.</pre>
+    <button class="copy" data-target="f0">Copiar prompt</button>
   </div>
+
+  <div class="card" id="instrumento">
+    <h2>3 &middot; Momento 3: instrumento desde el indicador de logro</h2>
+    <p class="subt">Copie el prompt, péguelo en la IA y adjunte la ficha de actividad que obtuvo en el Momento 2.</p>
+    <pre class="prompt" id="i0"><b>Rol:</b> Actúa como especialista en evaluación por competencias de CETPRO.
+
+<b>Interacción:</b> Adjunto mi ficha de actividad. Indicador a evaluar: C1 I1 (pesado de insumos). Pregúntame si falta un dato.
+
+<b>Tarea:</b> Elabora una lista de cotejo con 5 ítems observables del pesado, columnas Sí, No y retroalimentación, y su conversión a nota.
+
+<b>Adaptabilidad:</b> Un desempeño observable por ítem; sin términos vagos; escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU); sin niveles AD, A, B, C; entrégalo en un archivo Word (.docx) descargable.</pre>
+    <button class="copy" data-target="i0">Copiar prompt</button>
+  </div>
+  <div class="card" id="registro">
+    <h2>4 &middot; Registro de evaluación en Excel</h2>
+    <p class="subt">Use datos ficticios, sin nombres reales de estudiantes.</p>
+    <pre class="prompt" id="r0"><b>Rol:</b> Actúa como asistente experto en hojas de cálculo (Excel o Google Sheets) para registros de evaluación de CETPRO.
+
+<b>Interacción:</b> Mi registro tiene, por estudiante, las columnas C1, C2, C3, C4 y Actitudinal (0 a 20), en las columnas C a G desde la fila 5. Hay filas vacías y aparece #DIV/0!. Uso Excel en español.
+
+<b>Tarea:</b> Dame las fórmulas para: 1) el promedio por estudiante redondeado a entero; 2) la condición Aprobado (13 a 20) o Desaprobado (0 a 12); 3) el conteo de estudiantes por condición.
+
+<b>Adaptabilidad:</b> Funciones en español (PROMEDIO, REDONDEAR, SI.ERROR, SI, CONTAR.SI), explicadas paso a paso; las filas vacías deben quedar en blanco, sin error.</pre>
+    <button class="copy" data-target="r0">Copiar prompt</button>
+  </div>
+
+  <div class="card" id="validar">
+    <h2>5 &middot; Validar en NotebookLM: sílabo, ficha e instrumento</h2>
+    <p class="subt">1) Abra <a href="https://notebooklm.google.com/" target="_blank" rel="noopener">NotebookLM</a> y cree un cuaderno nuevo. 2) Suba como fuentes su sílabo, su ficha de actividad y su instrumento (Word o PDF). 3) Copie este prompt y péguelo en el chat del cuaderno. (También funciona en ChatGPT adjuntando los tres documentos).</p>
+    <pre class="prompt" id="v0"><b>Rol:</b> Actúa como revisor de documentos curriculares de CETPRO.
+
+<b>Interacción:</b> Usa solo las fuentes cargadas: el sílabo, la ficha de actividad y el instrumento de evaluación.
+
+<b>Tarea:</b> Revisa su coherencia y entrega una tabla (elemento, ¿coherente? sí/no, cita de la fuente, corrección): el indicador de la ficha existe en el sílabo y no fue modificado; la ficha tiene inicio, proceso y cierre y sus tiempos suman la duración; cada ítem del instrumento sale del indicador de logro.
+
+<b>Adaptabilidad:</b> Verifica escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU); sin niveles AD, A, B, C; un solo desempeño observable por ítem. No reescribas los documentos: solo señala errores y su corrección.</pre>
+    <button class="copy" data-target="v0">Copiar prompt</button>
+  </div>
+
+  <div class="card" id="mejorar">
+    <h2>6 &middot; Transferencia: mejore su instrumento</h2>
+    <p class="subt">Adjunte una lista de cotejo o rúbrica que ya use en su módulo.</p>
+    <pre class="prompt" id="m0"><b>Rol:</b> Actúa como especialista en evaluación por competencias de CETPRO y revisor de instrumentos de evaluación.
+
+<b>Interacción:</b> Adjunto mi lista de cotejo o rúbrica, y la capacidad e indicadores de logro de la unidad didáctica. Si falta algún dato, pregúntamelo antes de responder.
+
+<b>Tarea:</b> Revisa el instrumento: coherencia con la capacidad e indicador de logro, ítems observables, un desempeño por ítem, escala y puntajes que sumen correctamente. Entrega una tabla: ítem, observación, propuesta de mejora.
+
+<b>Adaptabilidad:</b> No reescribas todo el instrumento: solo propone cambios justificados; escala vigesimal con nota mínima aprobatoria 13 (RVM N.° 188-2020-MINEDU); sin niveles AD, A, B, C; mantén el formato institucional.</pre>
+    <button class="copy" data-target="m0">Copiar prompt</button>
+  </div>
+
   <footer>
     <strong>La IA propone. Tú decides.</strong> Valida cada instrumento frente a tu unidad didáctica y a la RVM N.° 188-2020-MINEDU antes de aplicarlo.
   </footer>
